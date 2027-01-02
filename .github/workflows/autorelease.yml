@@ -53,7 +53,7 @@ jobs:
         git config user.email actions-bot@users.noreply.github.com
         
     - name: Create Pull Request if there is new stuff from updaters
-      uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8
+      uses: peter-evans/create-pull-request@9f65713476493cc4f5e5936bffc153e912e103d6 # v8
       if: github.event_name != 'pull_request' && github.event_name != 'workflow_dispatch' && !startsWith(github.ref, 'refs/tags/')
       id: pr_create
       with:
